@@ -48,6 +48,8 @@ font_size                           14
 line_extra_height                   2
 tab_width                           4
 
+auto_detect_tab_width               false
+
 theme                               peeknext-dark
 adaptive_theme                      peeknext-light, peeknext-dark -- set theme to "adaptive" to use
 
@@ -56,8 +58,6 @@ auto_complete                       true
 
 file_explorer_root                  -- absolute path to folder to set as root on startup, default is Desktop
 file_types_to_exclude               .dmg, .app, .git, .ttf, .dylib, .so, .venv, .pyc, .zip, .egg, .DS_Store, dist, build
-
-files_to_open_on_startup            -- list of absolute paths to files to open on startup, e.g. todo.org, notes.txt, work.py
 
 inline_command_in_files             txt, md, org,
 inline_shell_symbol                 %
@@ -101,10 +101,9 @@ cursor_trail_effect                 false
 -- statusbar
 
 show_line_info                      true
--- show_word_count                     false
 show_file_explorer_root             true
 show_file_with_path                 false
-show_model_info                     true
+show_model_info                     false
 show_active_lexer                   true
 
 -- show_debug_info                     false
@@ -448,6 +447,10 @@ extend_to_buffer_9
 -- _error                       (used in diffs)
 -- _warning                     (used in diffs, warnings in status bar)
 -- _success                     (used in diffs)
+
+-- _diff_added                  (optional style for diff added marker, fallback to _success)
+-- _diff_removed                (optional style for diff removed marker, fallback to _error)
+-- _diff_changed                (optional style for diff changed marker, fallback to _warning)
 
 -- _selection                   (optional style for selections, fallback to cursor color)
 -- _bold                        (optional style for bold rich text syntax, fallback to builtin)
